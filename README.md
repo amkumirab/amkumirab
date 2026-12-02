@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/identity.svg" width="900" alt="Mirab's animated ASCII portrait and name; Data Analysis student in Messina, Italy" />
+<img src="./assets/mirab-banner.svg" width="900" alt="Mirab's ASCII portrait and orbital design; Data Analysis student in Messina, Italy" />
 
 </div>
 
