@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="88" viewBox="0 0 415 88">
+<title>Customer Churn Intelligence</title>
+<desc>I compare models that predict which customers might leave a phone company.</desc>
+<style>
+text{font-family:"Segoe UI",Arial,sans-serif}.name{font-weight:600;font-size:14px;fill:#136259}.body{fill:#435363;font-size:13px}.icon{stroke:#936e35}
+@media(prefers-color-scheme:dark){.name{fill:#b6dfd8}.body{fill:#a8b7c1}.icon{stroke:#c3b083}}
+</style>
+<path d="M0 .6H405" stroke="#738189" stroke-opacity=".28"/>
+<g transform="translate(4 17) scale(1.08)" class="icon" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21H22M4 17V11H7V17ZM11 17V3H14V17ZM18 17V7H21V17Z"/></g>
+<text x="44" y="29" class="name">Customer Churn Intelligence</text>
+<text x="44" y="51" class="body">I compare models that predict which customers</text>
+<text x="44" y="69" class="body">might leave a phone company.</text>
+</svg>

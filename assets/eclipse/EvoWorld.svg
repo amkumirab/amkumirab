@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="88" viewBox="0 0 415 88">
+<title>EvoWorld</title>
+<desc>I change one rule in a digital ecosystem and see what happens.</desc>
+<style>
+text{font-family:"Segoe UI",Arial,sans-serif}.name{font-weight:600;font-size:14px;fill:#136259}.body{fill:#435363;font-size:13px}.icon{stroke:#936e35}
+@media(prefers-color-scheme:dark){.name{fill:#b6dfd8}.body{fill:#a8b7c1}.icon{stroke:#c3b083}}
+</style>
+<path d="M0 .6H405" stroke="#738189" stroke-opacity=".28"/>
+<g transform="translate(4 17) scale(1.08)" class="icon" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V10M12 18C2 18 2 12 3 8Q10 9 12 15M12 14Q11 3 21 2Q23 11 12 14M12 7Q8 4 9 2"/></g>
+<text x="44" y="29" class="name">EvoWorld</text>
+<text x="44" y="51" class="body">I change one rule in a digital ecosystem and see</text>
+<text x="44" y="69" class="body">what happens.</text>
+</svg>

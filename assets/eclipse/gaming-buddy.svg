@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="88" viewBox="0 0 415 88">
+<title>Gaming Buddy</title>
+<desc>I keep notes, clues and screenshots close while I play.</desc>
+<style>
+text{font-family:"Segoe UI",Arial,sans-serif}.name{font-weight:600;font-size:14px;fill:#136259}.body{fill:#435363;font-size:13px}.icon{stroke:#936e35}
+@media(prefers-color-scheme:dark){.name{fill:#b6dfd8}.body{fill:#a8b7c1}.icon{stroke:#c3b083}}
+</style>
+<path d="M0 .6H405" stroke="#738189" stroke-opacity=".28"/>
+<g transform="translate(4 17) scale(1.08)" class="icon" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5h6Q20 4 21 11L23 18Q22 22 17 17H7Q2 22 1 18L3 10Q4 4 9 5M5 11H11M8 8V14M15 12h1m1-3h1"/></g>
+<text x="44" y="29" class="name">Gaming Buddy</text>
+<text x="44" y="51" class="body">I keep notes, clues and screenshots close while I</text>
+<text x="44" y="69" class="body">play.</text>
+</svg>

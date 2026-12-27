@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="88" viewBox="0 0 415 88">
+<title>Simulation Run Assistant</title>
+<desc>I keep simulation settings and results together so I can compare runs.</desc>
+<style>
+text{font-family:"Segoe UI",Arial,sans-serif}.name{font-weight:600;font-size:14px;fill:#136259}.body{fill:#435363;font-size:13px}.icon{stroke:#936e35}
+@media(prefers-color-scheme:dark){.name{fill:#b6dfd8}.body{fill:#a8b7c1}.icon{stroke:#c3b083}}
+</style>
+<path d="M0 .6H405" stroke="#738189" stroke-opacity=".28"/>
+<g transform="translate(4 17) scale(1.08)" class="icon" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-9 4 18 3-9h5M12 2a10 10 0 1 1-0.1 0"/></g>
+<text x="44" y="29" class="name">Simulation Run Assistant</text>
+<text x="44" y="51" class="body">I keep simulation settings and results together</text>
+<text x="44" y="69" class="body">so I can compare runs.</text>
+</svg>

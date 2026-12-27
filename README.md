@@ -1,34 +1,27 @@
-<div align="center">
+![A lone knight watches an eclipse over a ruined citadel. The M and sword mark sits inside the moon.](./assets/eclipse/sky.png)
 
-<img src="./assets/mirab-banner.svg" width="900" alt="Mirab's ASCII portrait and orbital design; Data Analysis student in Messina, Italy" />
+## Hi, I'm Mirab 👋
 
-</div>
+I'm a Data Analysis student at the University of Messina, Italy.
 
-## Hi, I'm Mirab
+I enjoy exploring different fields, learning new things, and turning my ideas into small experiments and projects.
 
-My name is AmirAli Mirabzadeh Ardekani, but I go by Mirab. I'm a Data Analysis student based in Messina, Italy.
+Some of my projects are built to solve problems I encounter in everyday life, while others simply come from curiosity.
 
-I like building tools for problems I encounter myself. I'm curious about different fields and enjoy learning the skills a project calls for. I hope the things I build can be useful to other people too.
+Outside of programming, I enjoy video games, astronomy, physics, and discovering new technologies.
 
-## What I'm working on
+I'm still learning, and this is where I share my journey.
 
-My main focus right now is a project connected to [Simulation Run Assistant](https://github.com/amkumirab/simulation-run-assistant), working with engineering simulation workflows.
+<p><picture>
+  <source media="(max-width: 980px)" srcset="./assets/eclipse/embers-mobile.svg">
+  <img src="./assets/eclipse/embers.svg" width="100%" alt="A Year in Embers – Mirab’s public GitHub contribution calendar. Brighter squares mean more contributions.">
+</picture></p>
 
-Alongside that, I'm learning C++ as a step toward game development. I enjoy video games, and some of my projects bring that interest into everyday tools.
+<p><img src="./assets/eclipse/favorites.svg" width="230" alt="A few of my favorites"></p>
 
-## Projects I care about
-
-- [Simulation Run Assistant](https://github.com/amkumirab/simulation-run-assistant): Tools for organizing simulation runs, comparing results, and working with COMSOL.
-- [Gaming Buddy](https://github.com/amkumirab/gaming-buddy): An in-game overlay for keeping screenshots, notes, and clues close at hand.
-- [Solo Studying](https://github.com/amkumirab/solo-studying-app): An Android app that turns study sessions into RPG-style progress and rewards.
-- [Gesture Canvas](https://github.com/amkumirab/gesture-canvas): A drawing canvas controlled through hand gestures.
-
-<div align="center">
-
-<img src="./assets/contributions.svg" width="900" alt="Mirab's GitHub contribution calendar with an animated spacecraft" />
-
-<br><br>
-
-<img src="./assets/signal.svg" width="900" alt="Public GitHub activity and primary languages across Mirab's repositories" />
-
-</div>
+<a href="https://github.com/amkumirab/EvoWorld"><img src="./assets/eclipse/EvoWorld.svg" alt="EvoWorld — I change one rule in a digital ecosystem and see what happens."></a>
+<a href="https://github.com/amkumirab/simulation-run-assistant"><img src="./assets/eclipse/simulation-run-assistant.svg" alt="Simulation Run Assistant — I keep simulation settings and results together so I can compare runs."></a>
+<a href="https://github.com/amkumirab/gaming-buddy"><img src="./assets/eclipse/gaming-buddy.svg" alt="Gaming Buddy — I keep notes, clues and screenshots close while I play."></a>
+<a href="https://github.com/amkumirab/solo-studying-app"><img src="./assets/eclipse/solo-studying-app.svg" alt="Solo Studying — An Android study timer that lets me battle a boss as I study."></a>
+<a href="https://github.com/amkumirab/gesture-canvas"><img src="./assets/eclipse/gesture-canvas.svg" alt="Gesture Canvas — I draw with my index finger and pinch to move shapes on screen."></a>
+<a href="https://github.com/amkumirab/customer-churn-intelligence"><img src="./assets/eclipse/customer-churn-intelligence.svg" alt="Customer Churn Intelligence — I compare models that predict which customers might leave a phone company."></a>
