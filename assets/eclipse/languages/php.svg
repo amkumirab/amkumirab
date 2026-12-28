@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="122" viewBox="0 0 100 122" role="img">
+<title>PHP · 1.2% · Art Gallery</title>
+<defs><linearGradient id="card" x2=".24" y2="1"><stop stop-color="#152729"/><stop offset="1" stop-color="#0e171c"/></linearGradient></defs>
+<rect x=".6" y=".7" width="98.8" height="120.5" rx="6" stroke="#304042" fill="url(#card)"/>
+<g transform="translate(50 28)">
+<circle r="18" stroke="#345254" stroke-width="2.3" fill="#102126"/>
+<circle r="18" transform="rotate(-90)" fill="none" stroke="#f4d293" stroke-width="2.3" stroke-dasharray="1.37590 114"/>
+<path d="M13-17L14-14L17-13L14-12L13-9L12-12L9-13L12-14Z" fill="#f7db9d"/>
+<ellipse rx="14" ry="8" fill="none" stroke="#e2c48e" stroke-width="1.2"/><text y="3" text-anchor="middle" fill="#abe0d4" font-family="Arial,sans-serif" font-weight="bold" font-style="italic" font-size="11">php</text></g>
+<g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif"><text x="50" y="65" fill="#d2eee8" font-weight="600" font-size="13.5">PHP</text>
+<text x="50" y="90" fill="#f3d9a7" font-size="19" font-weight="600">1.2%</text>
+<text x="50" y="110" fill="#b4c0c6" font-size="11.5">Art Gallery</text></g>
+</svg>

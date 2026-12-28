@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="122" viewBox="0 0 100 122" role="img">
+<title>Dart · 1.8% · NearBuy</title>
+<defs><linearGradient id="card" x2=".24" y2="1"><stop stop-color="#152729"/><stop offset="1" stop-color="#0e171c"/></linearGradient></defs>
+<rect x=".6" y=".7" width="98.8" height="120.5" rx="6" stroke="#304042" fill="url(#card)"/>
+<g transform="translate(50 28)">
+<circle r="18" stroke="#345254" stroke-width="2.3" fill="#102126"/>
+<circle r="18" transform="rotate(-90)" fill="none" stroke="#f4d293" stroke-width="2.3" stroke-dasharray="2.02101 114"/>
+<path d="M13-17L14-14L17-13L14-12L13-9L12-12L9-13L12-14Z" fill="#f7db9d"/>
+<path fill="#9cdccd" d="M-11-3L-6-8H6L10-4V9ZM-10-2L7 9H-4Z"/><path fill="#eed19c" d="M-5-9 0-12 9-5 6-9ZM-10-1V5L-5 9Z"/><path d="M-6-8L10 9" stroke="#244345" stroke-width="1.2"/></g>
+<g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif"><text x="50" y="65" fill="#d2eee8" font-weight="600" font-size="13.5">Dart</text>
+<text x="50" y="90" fill="#f3d9a7" font-size="19" font-weight="600">1.8%</text>
+<text x="50" y="110" fill="#b4c0c6" font-size="11.5">NearBuy</text></g>
+</svg>

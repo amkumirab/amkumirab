@@ -1,0 +1,48 @@
+name: Refresh Mirab language shares
+
+on:
+  schedule:
+    - cron: '17 7 * * 1'
+      timezone: Europe/Rome
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: false
+
+jobs:
+  language-share:
+    if: github.repository == 'amkumirab/amkumirab' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the profile
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Count public source files and render all eight cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/language_share.py
+      - name: Commit only updated language cards and their README section
+        shell: bash
+        env:
+          TARGET: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          git diff --cached --quiet
+          git add -- README.md assets/eclipse/languages/{python,kotlin,typescript,java,dart,php,javascript,sql}.svg
+          git diff --quiet
+          if git diff --cached --quiet; then
+            echo "Language shares are current."
+            exit 0
+          fi
+          git diff --cached --check
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'chore: refresh public language shares'
+          git push origin "HEAD:refs/heads/$TARGET"
