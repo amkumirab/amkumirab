@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="846" height="228" viewBox="0 0 846 228" role="img">
-<title>A Year in Embers · 578 contributions   ·   97 days in a row</title><desc>Dec 28, 2025 – Dec 29, 2026. 148 active days. One square per day, weeks begin on Sunday.</desc>
+<title>A Year in Embers · 584 contributions   ·   98 days in a row</title><desc>Dec 28, 2025 – Dec 30, 2026. 149 active days. One square per day, weeks begin on Sunday.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111a1e"/><stop offset="1" stop-color="#070e13"/></linearGradient>
 <radialGradient id="glow" cx=".84" cy=".45" r=".7"><stop stop-color="#123139"/><stop offset="1" stop-color="#10292e" stop-opacity="0"/></radialGradient>
@@ -78,7 +78,7 @@
 <circle cx="7" cy="37" r="0.8" fill="#fbe2a9" opacity=".27"/>
 <g transform="translate(21 16) scale(.85)" stroke="#dac69a" fill="none"><circle cx="20" cy="20" r="13"/><circle cx="20" cy="20" r="10" stroke-opacity=".4"/><path d="M20 0L21 6H19ZM20 40L21 34H19ZM0 20L6 19V21ZM40 20L34 19V21Z" fill="#eed8ac"/><path d="M14 12Q12 26 28 26A10 10 0 0 1 14 12" fill="#f3e5b3"/></g>
 <text x="66" y="41" class="gold" style="font-size:22px">A Year in Embers</text>
-<text class="stats" x="824" y="39" text-anchor="end">578 contributions   ·   97 days in a row</text>
+<text class="stats" x="824" y="39" text-anchor="end">584 contributions   ·   98 days in a row</text>
 <text x="21" y="105.0">Mon</text>
 <text x="21" y="134.0">Wed</text>
 <text x="21" y="163.0">Fri</text>
@@ -460,8 +460,9 @@
 <rect class="day" x="794.98" y="167.06" width="11.61" height="11.61" rx="2" fill="#408c88" stroke="#ffffff16" stroke-width=".7"><title>2026-12-26 · 3</title></rect>
 <rect class="day" x="809.49" y="80.00" width="11.61" height="11.61" rx="2" fill="#80d2bc" stroke="#ffffff16" stroke-width=".7"><title>2026-12-27 · 7</title></rect>
 <rect class="day" x="809.49" y="94.51" width="11.61" height="11.61" rx="2" fill="#245458" stroke="#ffffff16" stroke-width=".7"><title>2026-12-28 · 2</title></rect>
-<rect class="day" x="809.49" y="109.02" width="11.61" height="11.61" rx="2" fill="#1b282e" stroke="#efd59a" stroke-width=".7"><title>2026-12-29 · 0</title></rect>
-<text x="22" y="211">Dec 28, 2025 – Dec 29, 2026   ·   148 active days</text>
+<rect class="day" x="809.49" y="109.02" width="11.61" height="11.61" rx="2" fill="#80d2bc" stroke="#ffffff16" stroke-width=".7"><title>2026-12-29 · 6</title></rect>
+<rect class="day" x="809.49" y="123.53" width="11.61" height="11.61" rx="2" fill="#1b282e" stroke="#efd59a" stroke-width=".7"><title>2026-12-30 · 0</title></rect>
+<text x="22" y="211">Dec 28, 2025 – Dec 30, 2026   ·   149 active days</text>
 <text x="686" y="211">Less</text><text x="796" y="211">More</text>
 <rect x="718" y="202" width="10" height="10" rx="2" fill="#1b282e"/>
 <rect x="733" y="202" width="10" height="10" rx="2" fill="#245458"/>
